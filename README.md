@@ -9,6 +9,10 @@
 - Quais são os relatórios?
 - Qual é o modelo de precificação do projeto?
 - Quais recursos são necessários para o bom funcionamento do projeto?
+- Quais são os concorrentes do projeto?
+- Quais são os concorrentes do agricultor?
+- Qual é o impacto social do projeto?
+- O projeto se enquadra em alguma lei? Qual?
 
 [Objetivos de Desenvolvimento Sustentável](./ODS.md)
 
