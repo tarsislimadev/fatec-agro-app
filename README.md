@@ -1,1 +1,1 @@
-# fatec-agro-app
+# Fatec Agro app
