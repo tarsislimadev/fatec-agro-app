@@ -7,3 +7,5 @@
 - Quais são os relatórios?
 - Qual é o modelo de precificação do projeto?
 - Quais recursos são necessários para o bom funcionamento do projeto?
+
+[Objetivos de Desenvolvimento Sustentável](./ODS.md)
