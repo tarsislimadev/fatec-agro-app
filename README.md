@@ -2,6 +2,7 @@
 
 ## Perguntas Essenciais
 
+- Esse projeto é só acadêmico ou comercial também?
 - Qual é a dor do agricultor?
 - Qual é o modelo do negócio do cliente?
 - Qual é o ROI?
