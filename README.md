@@ -14,6 +14,7 @@
 - Quais são os concorrentes do agricultor?
 - Qual é o impacto social do projeto?
 - O projeto se enquadra em alguma lei? Qual?
+- Quais metodologias são aplicadas no projeto?
 
 [Objetivos de Desenvolvimento Sustentável](./ODS.md)
 
