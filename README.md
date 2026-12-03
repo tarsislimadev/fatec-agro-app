@@ -21,3 +21,7 @@
 ## Perguntas Opcionais
 
 - Quanto os desenvolvedores entendem do domínio do projeto?
+
+## Para apresentar
+
+- Exemplos de aplicação
